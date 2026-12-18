@@ -1,0 +1,200 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram name="10_wireframes" id="page1">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1040" pageHeight="1120" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="15" y="15" width="320" height="335" as="geometry"/>
+        </mxCell>
+        <mxCell id="3" value="Login / Register" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="16" y="16" width="318" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" value="GIKI email" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="90" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="5" value="Password" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="149" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="6" value="Log in | Register" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="208" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="7" value="Forgot password / resend link" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="267" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="8" value="Guest" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="25" y="325" width="300" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="9" value="" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="360" y="15" width="320" height="335" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" value="Student Dashboard" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="361" y="16" width="318" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="11" value="Search | Report lost / found" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="373" y="90" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="12" value="My reports | My claims" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="373" y="149" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="13" value="Notifications" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="373" y="208" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="14" value="Log out" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="373" y="267" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="15" value="Student" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="370" y="325" width="300" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="16" value="" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="705" y="15" width="320" height="335" as="geometry"/>
+        </mxCell>
+        <mxCell id="17" value="Search / Item Details" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="706" y="16" width="318" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="18" value="Keyword | Category | Location" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="718" y="90" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="19" value="Date range | Lost / Found" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="718" y="149" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="20" value="Matching public listings" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="718" y="208" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="21" value="Item details → Claim" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="718" y="267" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="22" value="Student" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="715" y="325" width="300" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="23" value="" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="15" y="380" width="320" height="335" as="geometry"/>
+        </mxCell>
+        <mxCell id="24" value="Report Lost / Found" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="16" y="381" width="318" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="25" value="Title | Category | Location" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="455" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="26" value="Date | Description | Photos ≤ 3" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="514" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="27" value="Found only: question + private detail" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="573" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="28" value="Submit | Edit / close own" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="632" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="29" value="Student / Administrator" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="25" y="690" width="300" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="30" value="" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="360" y="380" width="320" height="335" as="geometry"/>
+        </mxCell>
+        <mxCell id="31" value="Claim Form / My Claims" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="361" y="381" width="318" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="32" value="Verification question" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="373" y="455" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="33" value="Your answer (private)" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="373" y="514" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="34" value="Submit | Reply / Withdraw" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="373" y="573" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="35" value="Status and notifications" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="373" y="632" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="36" value="Student" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="370" y="690" width="300" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="37" value="" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="705" y="380" width="320" height="335" as="geometry"/>
+        </mxCell>
+        <mxCell id="38" value="Admin Claim Queue / Review" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="706" y="381" width="318" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="39" value="Submitted / Under Review" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="718" y="455" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="40" value="Claim answers | Private details" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="718" y="514" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="41" value="Mandatory reason" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="718" y="573" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="42" value="Approve | Reject | Request info" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="718" y="632" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="43" value="Administrator" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="715" y="690" width="300" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="44" value="" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="15" y="745" width="320" height="335" as="geometry"/>
+        </mxCell>
+        <mxCell id="45" value="Record Handover" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="16" y="746" width="318" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="46" value="Approved claim / Reserved item" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="820" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="47" value="Physical GIKI ID checked" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="879" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="48" value="Confirm handover | ID mismatch" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="938" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="49" value="Read-only record; Returned" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="28" y="997" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="50" value="Administrator" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="25" y="1055" width="300" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="51" value="" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="360" y="745" width="320" height="335" as="geometry"/>
+        </mxCell>
+        <mxCell id="52" value="User Management" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="361" y="746" width="318" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="53" value="Find / Create account" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="373" y="820" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="54" value="Role | Active / Deactivated" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="373" y="879" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="55" value="Unlock | Change role" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="373" y="938" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="56" value="Confirm | Log out" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="373" y="997" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="57" value="System Administrator" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="370" y="1055" width="300" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="58" value="" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=18;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="705" y="745" width="320" height="335" as="geometry"/>
+        </mxCell>
+        <mxCell id="59" value="Audit Log" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=19;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="706" y="746" width="318" height="57" as="geometry"/>
+        </mxCell>
+        <mxCell id="60" value="Date | User | Action | Item" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="718" y="820" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="61" value="Append-only event entries" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="718" y="879" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="62" value="Filter | Export CSV" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="718" y="938" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="63" value="No edit or delete" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rounded=1;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="718" y="997" width="294" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="64" value="System Administrator" style="html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=0;align=center;verticalAlign=middle;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="715" y="1055" width="300" height="20" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

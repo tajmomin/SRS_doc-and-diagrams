@@ -1,0 +1,16 @@
+CS325 Group 5 - Tools and Versions Used
+Project: GIKiLost (Lost and Found System for GIKI)
+
+1. Microsoft Word - Microsoft 365 / Word 2024
+   Used for: SRS document (GIKiLost_SRS_version1.4.docx)
+
+2. draw.io (diagrams.net) - Desktop / Web v24.7
+   Used for: All UML diagrams and wireframes
+   Files:01_context.drawio through 10_wireframes.drawio
+
+3. GitHub - web version 
+   Used for: Version control of drafts and diagrams
+   Repository: https://github.com/tajmomin/SRS_doc-and-diagrams
+
+4. Turnitin - By librarian
+   Used for: Similarity Index and AI writing checks of the SRS
